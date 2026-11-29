@@ -3,7 +3,7 @@
 Repositório dedicado aos exercícios e estudos de fundamentos de lógica de programação e algoritmos, desenvolvidos em **Java**, **Portugol** e **Python**.
 
 ---
-
+ 
 ## 📁 Estrutura do Repositório
 
 O projeto está organizado por linguagens e módulos de conhecimento:
